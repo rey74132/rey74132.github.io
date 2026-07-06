@@ -1,0 +1,22 @@
+body {
+    background-color: #db58cc;
+    color: #eef7fc;
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+h1 {
+    color: #38698c;
+}
+
+h2 {
+    color: #eef2f3;
+}
+
+a {
+    color: #ecf0ed;
+}
+
+p {
+    color: #f1f4f6;
+}
